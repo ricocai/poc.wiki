@@ -1,4 +1,4 @@
-About agorithm based on GoLang!
+About agorithm based on GoLang!（Just for self-learning!）
 
 # array and linked list
 最长公共子序列算法
